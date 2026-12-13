@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/blinklabs-io/cardano-models v0.7.2
-	github.com/blinklabs-io/gouroboros v0.221.0
+	github.com/blinklabs-io/gouroboros v0.224.3
 	github.com/blockfrost/blockfrost-go v0.5.0
 	github.com/fxamacker/cbor/v2 v2.10.0
 	github.com/kelseyhightower/envconfig v1.4.0
@@ -16,7 +16,7 @@ require (
 require (
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/bits-and-blooms/bitset v1.25.0 // indirect
-	github.com/blinklabs-io/plutigo v0.13.0 // indirect
+	github.com/blinklabs-io/plutigo v0.13.1 // indirect
 	github.com/btcsuite/btcd/btcec/v2 v2.5.1 // indirect
 	github.com/btcsuite/btcd/btcutil v1.2.0 // indirect
 	github.com/btcsuite/btcd/chaincfg/chainhash v1.2.0 // indirect
